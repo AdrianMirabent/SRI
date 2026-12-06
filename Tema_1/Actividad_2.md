@@ -283,7 +283,7 @@ Vamos a crear el fichero.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/aaa0933d-9b95-4306-91d5-eb8a45af57ae" />
 
-<img height="800" alt="image" src="https://github.com/user-attachments/assets/c93faf46-c407-4e85-a37b-189aa7fc9514" />
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/5d881550-e3d2-44a5-adcc-e7782e625d56" />
 
 Ahora lo vamos a probar. 
 
