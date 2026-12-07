@@ -70,14 +70,10 @@ http://regexone.com
 
 <img width="456" height="57" alt="image" src="https://github.com/user-attachments/assets/a6249a0f-30c2-477d-90c2-27fe43a2968b" /> Enunciado 15
 
-<img width="849" height="253" alt="image" src="https://github.com/user-attachments/assets/a21e48fc-1ae0-4999-9ce3-923a0ffff6ed" />
+<img width="849" height="253" alt="image" src="https://github.com/user-attachments/assets/a21e48fc-1ae0-4999-9ce3-923a0ffff6ed" /> <br/> <br/>
 
-Esto que van a ver aquí abajo son posibles soluciones a los apartados: 
-||
-||
-||
-||
-VV
+Esto que van a ver aquí abajo son posibles soluciones a los apartados: <br/>
+
 ### Directorios en /www/ cuyo nombre consista en tres dígitos.
 
     ^/www/\d{3}$
