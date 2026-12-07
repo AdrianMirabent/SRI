@@ -70,7 +70,11 @@ Ahora hacemos de nuevo la petición, pero esta vez introduciendo un usuario y un
 
 ## Punto 4. Crea un directorio llamado privado2 que permita el acceso sólo a los usuarios del grupo1.
 
+Nos vamos a /var/www/html y creamos la carpeta privado2.
+
 <img width="980" height="30" alt="image" src="https://github.com/user-attachments/assets/9d2d67bd-79f7-4cbd-8ec4-6b6b71a2b073" />
+
+Dentro de la carpeta privado2 creamos el fichero index.html.
 
 <img width="1067" height="28" alt="image" src="https://github.com/user-attachments/assets/3fec489f-f37a-44a3-a73d-42f96c1265c2" />
 
