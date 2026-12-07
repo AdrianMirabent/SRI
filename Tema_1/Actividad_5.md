@@ -14,9 +14,9 @@ En estos casos, se hace uso de las directivas Order, Deny y Allow.
 
 La diferencia radica en el orden en el que Apache va a permitir/denegar el acceso en este ejemplo concreto. 
 
-* En el primer caso, primero denegará el acceso a todos y luego permitirá la conexión desde 192.168.1.100. Se podrá acceder desde la IP 192.168.1.100.
+* En el primer caso, primero denegará el acceso a todos y luego permitirá la conexión desde 192.168.1.100. En este primer caso, se podrá acceder desde la IP 192.168.1.100.
 
-* En el segundo caso primero permitirá la conexión desde 192.168.1.100 y luego denegará el acceso a todos. No se podrá acceder desde ninguna IP. <br><br>
+* En el segundo caso primero permitirá la conexión desde 192.168.1.100 y luego denegará el acceso a todos. En este segundo caso, no se podrá acceder desde ninguna IP. <br><br>
 
 
 La equivalencia con la directiva Require del primer bloque sería: <br>
