@@ -68,7 +68,7 @@ Usando la directiva Require:
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a66e11cc-5229-4944-a008-128b62c1a5ab" />
 
 
-### d. Permite el acceso de las peticiones provenientes de "10.3.0.101".
+### d. Permite el acceso de las peticiones provenientes de "10.3.0.100" con máscara "255.255.0.0".
 
 Usando las directivas  Order, Deny y Allow:
 
