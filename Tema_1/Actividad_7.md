@@ -96,7 +96,7 @@ He creado previamente un archivo índice para Firefox en /var/www/html.
 
 Ahora voy a añadir las condiciones de reescritura para que cuando detecte que el navegador es Firefox me muestre la página que he configurado. 
 
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/605683f8-b149-4080-b6c8-fa394f64241e" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/5dcd9362-7351-4c94-9acb-6e8d3e6344f9" />
 
 Después de reiniciar Apache, nos vamos al navegador y lo comprobamos.
 
