@@ -86,15 +86,21 @@ Ahora nos vamos a /etc/apache2 y entramos en el archivo de configuración de apa
 
 <img height="110" alt="image" src="https://github.com/user-attachments/assets/52305200-5802-469e-b271-e4f8be265e33" />
 
-<img width="1614" height="450" alt="image" src="https://github.com/user-attachments/assets/fd1a85d8-4a7c-4122-9c89-f036fda5149d" />
+Ahora activamos el módulo authz_groupfile, que es necesario para autorizar usuarios mediante archivos de grupo. Y por último reiniciamos Apache. 
 
-<img width="1024" height="194" alt="image" src="https://github.com/user-attachments/assets/27c1a5b2-1ce8-4835-8a98-2744c99625f4" />
+<img height="160" alt="image" src="https://github.com/user-attachments/assets/a1b82c1c-4e5d-4953-b053-1befa13babb5" />
 
-<img width="1208" height="471" alt="image" src="https://github.com/user-attachments/assets/a1cfb99a-9f05-4752-a3e8-3711fc36eb95" />
+Y ahora por último nos vamos al navegador y vamos a acceder al directorio privado2 con el usuario2, que pertenece al grupo1. Vemos que podemos acceder. 
 
-<img width="1262" height="537" alt="image" src="https://github.com/user-attachments/assets/94aade4b-8cb6-4ea1-be94-f29d941a8a66" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/273c0e5e-8ca3-46ad-ad7f-66df5a701bcf" />
 
+<img height="100" alt="image" src="https://github.com/user-attachments/assets/21579d4f-8dae-4f27-a19b-300f293a136a" />
 
+Por último vamos a intentar acceder con el usuario3, que pertenece al grupo2. Vemos que no podemos acceder. 
+
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/45295b56-ebb0-4102-a302-864f4b14b102" />
+
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/81755109-e997-4d24-89c3-4e188f01d522" />
 
 
 
