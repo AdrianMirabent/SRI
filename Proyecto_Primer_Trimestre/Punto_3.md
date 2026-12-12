@@ -58,7 +58,7 @@ Aquí vamos a crear el archivo de configuración del sitio web, que llamamos cen
 * En ServerName establecemos el nombre del dominio. 
 * En DocumentRoot le indicamos la ruta donde se guardan los archivos de la página web.
 * Con Directory abrimos un bloque de directivas que solo se aplicarán a esa carpeta y subcarpetas. 
-* Con AllowOverride All permite que el archivo .htaccess incluido e WordPress sobreescriba la configuración general de Apache sobre esta carpeta.
+* Con AllowOverride All permite que el archivo .htaccess incluido en WordPress sobreescriba la configuración general de Apache sobre esta carpeta.
 * Con Require all granted concede permiso universal de acceso a los archivos de esta carpeta. Permite que cualquier cliente puede visualizar el contenido del sitio web sin restricciones de acceso por IP.
 * Con ErrorLog ${APACHE_LOG_DIR}/centro_error.log definimos donde se guardan los registros de errores específicos de este sitio web. APACHE_LOG_DIR apunta a la carpeta de logs por defecto de Apache.
 * Con CustomLog ${APACHE_LOG_DIR}/centro_access.log combined definimos donde se guardan las visitas y peticiones que reciba el sitio web.
